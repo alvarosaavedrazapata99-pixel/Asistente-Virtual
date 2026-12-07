@@ -123,11 +123,7 @@
     const ol = el("ol"); for (const x of r.ganancias) ol.append(el("li", null, x)); g.append(ol); vista.append(g);
     const p = planes[r.plan] || { n: r.plan, r: "", i: 0, m: 0 };
     const pl = el("div", "dg-card dg-plan"); pl.append(el("h3", null, "Plan sugerido para empezar"), el("p", "dg-plan-n", p.n + (r.modulo ? " + módulo de leads y CRM" : "")), el("p", "mute", p.r));
-    const det = el("details", "inversion"); det.append(el("summary", null, "Ver inversión"));
-    const pr = el("div", "precio"); const mod = planes["modulo-leads-crm"];
-    pr.append(el("small", null, "Desde"), el("b", null, sol(p.i) + " pago inicial"), el("span", "mes", "+ " + sol(p.m) + " al mes"));
-    if (r.modulo && mod) pr.append(el("span", "mes", `Módulo de leads y CRM: desde ${sol(mod.i)} + ${sol(mod.m)} al mes`));
-    pr.append(el("p", "nota-precio", aclaracion + " El precio final se confirma por escrito.")); det.append(pr); pl.append(det); vista.append(pl);
+    pl.append(el("p", "mute", "La inversión la presentamos en una llamada privada y la recibes por escrito antes de pagar.")); vista.append(pl);
     const est = el("p", "mute", MENSAJES.enviando); est.id = "dg-estado"; est.setAttribute("role", "status"); vista.append(est);
     const cta = el("div", "cta");
     if (wa) { const a = el("a", "btn amb", "Conversar con un asesor"); a.href = wa; a.target = "_blank"; a.rel = "noopener noreferrer"; cta.append(a); }

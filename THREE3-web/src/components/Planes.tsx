@@ -1,4 +1,4 @@
-import { ACLARACION, mensualidadDetalle, PAGOS_APARTE, WEB, PRECIOS_BAJO_CLIC, planes, soles } from "@/lib/planes";
+import { ACLARACION, mensualidadDetalle, PAGOS_APARTE, WEB, PRECIOS_BAJO_CLIC, PRECIOS_OCULTOS, planes, soles } from "@/lib/planes";
 import { AgendarBtn } from "./AgendarBtn";
 import { Reveal } from "./Reveal";
 
@@ -13,7 +13,7 @@ export function Planes() {
             <span className="mono">Planes</span>
             <h2 style={{ marginTop: 10 }}>Elige cómo empezar</h2>
           </div>
-          <p>Precios en soles, desde. El alcance exacto y el precio final los confirmas por escrito después del diagnóstico.</p>
+          <p>{PRECIOS_OCULTOS ? "La inversión la presentamos en una llamada privada, según tu negocio. Recibes el alcance y el precio por escrito antes de pagar." : "Precios en soles, desde. El alcance exacto y el precio final los confirmas por escrito después del diagnóstico."}</p>
         </Reveal>
         <Reveal className="plans">
           {planes.map((p) => (
@@ -22,7 +22,9 @@ export function Planes() {
               <h3>{p.modulo ? p.nombre : `Plan ${p.nombre}`}</h3>
               <p className="resumen">{p.resumen}</p>
               {p.para && <p className="para"><b>Ideal para:</b> {p.para}</p>}
-              {PRECIOS_BAJO_CLIC ? (
+              {PRECIOS_OCULTOS ? (
+                <p className="para"><b>Inversión:</b> la presentamos en tu llamada privada.</p>
+              ) : PRECIOS_BAJO_CLIC ? (
                 <details className="inversion">
                   <summary>Ver inversión</summary>
                   <div className="precio">
@@ -51,7 +53,7 @@ export function Planes() {
                 ))}
               </ul>
               <AgendarBtn className="btn ghost" texto="Hacer mi diagnóstico" evento={`plan:${p.id}`} servicio={p.id} />
-              {!PRECIOS_BAJO_CLIC && <p className="nota-precio">{ACLARACION}</p>}
+              {!PRECIOS_OCULTOS && !PRECIOS_BAJO_CLIC && <p className="nota-precio">{ACLARACION}</p>}
             </article>
           ))}
         </Reveal>

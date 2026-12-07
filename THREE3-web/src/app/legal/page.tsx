@@ -57,7 +57,7 @@ export default function Legal() {
         <ul>
           <li>El diagnóstico automático es gratis, toma unos 3 minutos y no te obliga a contratar. Sus cifras son estimaciones orientativas calculadas con lo que respondes, no una garantía de resultados. Si lo pides, una persona lo revisa contigo en una llamada breve.</li>
           <li>Después del diagnóstico recibes una propuesta escrita con alcance, plazo y precio. El servicio empieza cuando aceptas esa propuesta.</li>
-          <li>Los precios del sitio están en soles (S/) y son «desde». El precio final es el de la propuesta aceptada.</li>
+          <li>La inversión se presenta en una llamada privada, en soles (S/). El precio final es el de la propuesta aceptada.</li>
           <li>Cada plan tiene un pago inicial y una mensualidad. La mensualidad incluye plataforma, IA, vigilancia, copias de seguridad, horas de mejora y un reporte.</li>
           <li>{ACLARACION}</li>
           <li>Los pagos en línea se procesan con Mercado Pago. Mientras no se anuncie lo contrario, funcionan solo en modo de prueba y no se cobra dinero real.</li>

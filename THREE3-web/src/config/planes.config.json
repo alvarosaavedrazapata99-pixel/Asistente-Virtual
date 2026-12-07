@@ -1,6 +1,6 @@
 {
-  "mostrar_precios": "bajo_clic",
-  "_nota_precios": "bajo_clic: el precio aparece al pulsar «Ver inversión» en cada plan. abierto: el precio se ve siempre. Cambiar solo este valor.",
+  "mostrar_precios": "oculto",
+  "_nota_precios": "bajo_clic: el precio aparece al pulsar «Ver inversión» en cada plan. abierto: el precio se ve siempre. oculto: no se muestra ningún precio; se presenta en la llamada privada. Cambiar solo este valor.",
   "_nota": "Planes y precios propuestos por el dueño (3-nov-2026), en soles. Todos se muestran con 'desde'. El alcance exacto de cada plan se define en el diagnóstico.",
   "moneda": "PEN",
   "mensualidad_incluye": [

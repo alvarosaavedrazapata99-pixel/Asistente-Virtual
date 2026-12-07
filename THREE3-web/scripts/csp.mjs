@@ -18,11 +18,12 @@ for (const v of [process.env.NEXT_PUBLIC_LEADS_ENDPOINT]) { try { const u = new 
 const conexion = ["'self'", "https://challenges.cloudflare.com", "https://cloudflareinsights.com", ...new Set(extra)].join(" ");
 
 const hashes = (html) => [...html.matchAll(/<script(?![^>]*\bsrc=)[^>]*>([\s\S]*?)<\/script>/g)].map((m) => `'sha256-${createHash("sha256").update(m[1]).digest("base64")}'`);
-const csp = (h) => [
+// /cafeterias (Tree Coffee) usa las fuentes de Google; el resto del sitio sigue sin recursos externos.
+const csp = (h, ruta = "") => [
   "default-src 'self'",
   `script-src 'self' ${[...new Set(h)].join(" ")} https://challenges.cloudflare.com https://static.cloudflareinsights.com`.replace(/\s+/g, " "),
-  "style-src 'self'", "style-src-attr 'unsafe-inline'",
-  "img-src 'self' data:", "media-src 'self'", "font-src 'self'",
+  ruta === "/cafeterias" ? "style-src 'self' https://fonts.googleapis.com" : "style-src 'self'", "style-src-attr 'unsafe-inline'",
+  "img-src 'self' data:", "media-src 'self'", ruta === "/cafeterias" ? "font-src 'self' https://fonts.gstatic.com" : "font-src 'self'",
   `connect-src ${conexion}`, "frame-src https://challenges.cloudflare.com",
   "frame-ancestors 'none'", "base-uri 'self'", "form-action 'self'", "object-src 'none'", "upgrade-insecure-requests",
 ].join("; ");
@@ -43,6 +44,9 @@ let t = `/*
 /assets/*
   Cache-Control: public, max-age=604800
 
+/cafeterias/*
+  Cache-Control: public, max-age=604800
+
 /pagar*
   Referrer-Policy: no-referrer
   Cache-Control: no-store
@@ -50,7 +54,7 @@ let t = `/*
 for (const p of paginas) {
   const rel = "/" + relative(salida, p).replace(/\\/g, "/").replace(/\.html$/, "");
   const ruta = rel === "/index" ? "/" : rel;
-  const regla = `\n${ruta}\n  Content-Security-Policy: ${csp(hashes(readFileSync(p, "utf8")))}\n`;
+  const regla = `\n${ruta}\n  Content-Security-Policy: ${csp(hashes(readFileSync(p, "utf8")), ruta)}\n`;
   t += regla;
   if (ruta === "/") t += `\n/index.html\n  Content-Security-Policy: ${csp(hashes(readFileSync(p, "utf8")))}\n`;
 }

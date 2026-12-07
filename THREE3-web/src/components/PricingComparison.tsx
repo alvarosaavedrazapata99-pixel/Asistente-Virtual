@@ -28,9 +28,9 @@ export function PricingComparison() {
             <thead>
               <tr>
                 <th>Funcionalidad</th>
-                <th>Inicial<br/><small>desde S/ 2,000</small></th>
-                <th>Profesional<br/><small>desde S/ 4,000</small></th>
-                <th>Avanzado<br/><small>desde S/ 7,500</small></th>
+                <th>Inicial</th>
+                <th>Profesional</th>
+                <th>Avanzado</th>
               </tr>
             </thead>
             <tbody>

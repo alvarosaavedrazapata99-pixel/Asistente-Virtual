@@ -18,6 +18,7 @@ const MARQUEE = ["Bot con IA", "WhatsApp", "Leads", "CRM", "Reportes", "Seguimie
 /** Menú: cada sección tiene un video corto (versión liviana) que se ve al pasar el cursor o al abrir el menú en el celular. */
 const MENU = [
   { href: "#demo", t: "Qué es", d: "Cómo funciona tu bot de fidelización", v: "svc_chatbot", escritorio: true },
+  { href: "#cafeterias", t: "Cafeterías", d: "Reels para tu cafetería", v: "svc_crm", escritorio: true },
   { href: "#planes", t: "Planes", d: "Elige cómo empezar", v: "svc_sheets", escritorio: true },
   { href: "#proceso", t: "Cómo funciona", d: "Cinco pasos, sin sorpresas", v: "svc_conecta", escritorio: true },
   { href: "#despues", t: "Funcionalidades", d: "Reportes, CRM y seguimiento", v: "svc_crm", escritorio: true },
@@ -107,6 +108,38 @@ export default function Home() {
       </div>
 
       <Demo />
+
+      <section id="cafeterias" className="tc-sec">
+        <div className="w">
+          <Reveal className="tc-wrap">
+            <div className="tc-top">
+              <div className="tc-copy">
+                <span className="mono">Para cafeterías</span>
+                <h2>Reels que llenan tu cafetería</h2>
+                <p className="tc-sub">Contenido profesional con tus bebidas y tu marca, listo para publicar.</p>
+                <ul className="tc-pts">
+                  <li><b>15 s</b> con sonido, listos para Instagram</li>
+                  <li><b>Tu marca</b> aparece al final del reel</li>
+                  <li><b>Recompra</b> con sellos digitales por WhatsApp</li>
+                </ul>
+                <div className="cta">
+                  <a className="btn" href="/cafeterias">Ver Tree Coffee en vivo →</a>
+                  <a className="btn ghost" href="https://wa.me/51934467321?text=Hola%20THREE3%2C%20quiero%20agendar%20una%20llamada%20privada%20para%20mi%20cafeter%C3%ADa">Agendar llamada privada</a>
+                </div>
+              </div>
+              <div className="tc-media">
+                <LoopVideo base="/videos/cafe_loop" poster="/videos/posters/cafe_loop.webp" label="Barra de una cafetería con la máquina de espresso y una taza de café" />
+                <span className="tc-badge">Reel de 15 s · con sonido</span>
+              </div>
+            </div>
+            <ul className="tc-packs tc-steps" aria-label="Cómo trabajamos">
+              <li><small>Paso 1</small><b>Llamada privada</b><span>Conversamos sobre tu cafetería, tu carta y tu objetivo.</span></li>
+              <li><small>Paso 2</small><b>Propuesta a tu medida</b><span>Aprobamos el concepto de cada reel antes de producir.</span></li>
+              <li><small>Paso 3</small><b>Reels listos</b><span>Producimos y entregamos en 72 h desde tu aprobación.</span></li>
+            </ul>
+          </Reveal>
+        </div>
+      </section>
 
       <Planes />
 

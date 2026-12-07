@@ -3,7 +3,7 @@ import Link from "next/link";
 import Script from "next/script";
 import { AgendarBtn } from "@/components/AgendarBtn";
 import { DESPUES, PASOS } from "@/components/Confianza";
-import { ACLARACION, mensualidadIncluye, planes, soles } from "@/lib/planes";
+import { ACLARACION, mensualidadIncluye, planes } from "@/lib/planes";
 
 export const metadata: Metadata = { title: "THREE3 · Presentación", robots: { index: false, follow: false }, referrer: "no-referrer" };
 
@@ -77,15 +77,11 @@ export default function Presentacion() {
               <span className="etq" data-reco hidden>Recomendado para ti</span>
               <h3>{p.modulo ? p.nombre : `Plan ${p.nombre}`}</h3>
               <p className="resumen">{p.resumen}</p>
-              <div className="precio">
-                <small>Desde</small>
-                <b>{soles(p.inicial)} <span>pago inicial</span></b>
-                <span className="mes">+ {soles(p.mensual)} al mes</span>
-              </div>
+              <p className="para"><b>Inversión:</b> en tu llamada privada.</p>
             </article>
           ))}
         </div>
-        <p className="mute">La mensualidad incluye: {mensualidadIncluye.join(", ").toLowerCase()}. {ACLARACION} El precio final se confirma por escrito después del diagnóstico.</p>
+        <p className="mute">La mensualidad incluye: {mensualidadIncluye.join(", ").toLowerCase()}. {ACLARACION} La inversión se presenta en una llamada privada y se confirma por escrito antes de pagar.</p>
       </section>
 
       <section className="slide" data-slide>

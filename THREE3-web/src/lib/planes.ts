@@ -24,6 +24,9 @@ export const ACLARACION: string = config.aclaracion;
 /** "bajo_clic": el precio se despliega con «Ver inversión». "abierto": siempre visible. */
 export const PRECIOS_BAJO_CLIC: boolean = config.mostrar_precios !== "abierto";
 
+/** "oculto": ningún precio en la web; la inversión se presenta en la llamada privada. */
+export const PRECIOS_OCULTOS: boolean = config.mostrar_precios === "oculto";
+
 const pen = (n: number) => `S/ ${n.toLocaleString("en-US")}`;
 export const soles = pen;
 

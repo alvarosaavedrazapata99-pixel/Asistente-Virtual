@@ -31,7 +31,7 @@ const FAQ: { t: string; items: { q: string; a: string }[] }[] = [
     { q: "¿Puedo hablar con una persona del equipo?", a: "Sí. En cualquier momento puedes escribirnos o pedir que te llamemos; el diagnóstico es automático, pero la propuesta la ve una persona." },
   ] },
   { t: "Precios y pagos", items: [
-    { q: "¿Cuánto cuesta?", a: "Los precios están en soles y son desde: pago inicial más mensualidad. El valor final lo recibes por escrito en la propuesta, después del diagnóstico gratis." },
+    { q: "¿Cuánto cuesta?", a: "Depende de tu negocio y del plan. La inversión (pago inicial más mensualidad) la presentamos en una llamada privada y la recibes por escrito en la propuesta, antes de pagar." },
     { q: "¿Por qué hay una mensualidad?", a: "Porque un bot no se instala y se olvida: cada mes lo mejoramos con tus conversaciones reales, lo vigilamos, hacemos copias de seguridad, actualizamos precios y textos y adaptamos los cambios de Meta. Incluye también la IA y la plataforma." },
     { q: "¿Quién paga los mensajes de WhatsApp, el dominio y el hosting?", a: ACLARACION + " Si prefieres, nosotros los compramos y gestionamos por ti. Te explicamos cada costo en la propuesta." },
     { q: "¿Puedo cambiar de plan más adelante?", a: "Sí. Puedes empezar con el Inicial y sumar el módulo de leads y CRM o pasar a otro plan cuando tu negocio lo pida." },
