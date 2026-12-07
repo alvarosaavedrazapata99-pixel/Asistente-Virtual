@@ -14,10 +14,10 @@ export const PASOS = [
 
 export const DESPUES = [
   { t: "Reportes", d: "Mira cuántas consultas llegan, qué preguntan y cuáles terminan en venta." },
-  { t: "Leads y CRM", d: "Cada interesado queda registrado y con su seguimiento." },
-  { t: "Seguimiento automático", d: "Recordatorios y mensajes a tiempo, siempre con el permiso del cliente." },
-  { t: "Más canales", d: "Suma Instagram, tu web u otros canales a tu bot." },
-  { t: "Web", d: "Una página profesional conectada a tu bot." },
+  { t: "Leads y CRM", d: "Cada interesado queda registrado y con su seguimiento automático." },
+  { t: "Club de sellos", d: "Programa de fidelización: da sellos, canjea ofertas, retiene clientes." },
+  { t: "Más canales", d: "Suma WhatsApp, Instagram, web o SMS a tu bot." },
+  { t: "Google Maps", d: "Completamos gratis tu ficha en Maps: fotos, horarios, verificación." },
   { t: "Capacitación", d: "Tu equipo aprende a usar el bot y a mejorarlo." },
 ];
 
@@ -88,10 +88,10 @@ export function Despues() {
       <div className="w">
         <Reveal className="sh">
           <div>
-            <span className="mono">Después de tu bot</span>
-            <h2 style={{ marginTop: 10 }}>Tu negocio sigue creciendo</h2>
+            <span className="mono">Funcionalidades incluidas</span>
+            <h2 style={{ marginTop: 10 }}>Crece sin límites</h2>
           </div>
-          <p>Cuando tu bot ya trabaja, puedes sumar estos servicios, uno a la vez.</p>
+          <p>Cada plan viene con funcionalidades para que sigas fidelizando: reportes, seguimiento automático y más canales.</p>
         </Reveal>
         <Reveal className="after">
           {DESPUES.map((d) => (

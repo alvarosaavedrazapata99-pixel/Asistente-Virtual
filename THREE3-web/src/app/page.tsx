@@ -4,28 +4,25 @@ import { ActivarDialog } from "@/components/ActivarDialog";
 import { AgendarBtn } from "@/components/AgendarBtn";
 import { Despues, Faq, Proceso } from "@/components/Confianza";
 import { Demo } from "@/components/Demo";
+import { Security } from "@/components/Security";
+import { PricingComparison } from "@/components/PricingComparison";
+import { Testimonials } from "@/components/Testimonials";
 import { Instagram } from "@/components/Instagram";
 import { LoopVideo } from "@/components/LoopVideo";
-import { Personaje } from "@/components/Personaje";
 import { Reveal } from "@/components/Reveal";
 import { Planes } from "@/components/Planes";
-import { DETALLES } from "@/lib/detalles";
 import { PRECIOS_BAJO_CLIC } from "@/lib/planes";
 
-const MARQUEE = ["Bot con IA", "WhatsApp", "Leads", "CRM", "Reportes", "Seguimiento", "Personaje 3D", "Videojuegos"];
+const MARQUEE = ["Bot con IA", "WhatsApp", "Leads", "CRM", "Reportes", "Seguimiento", "Fidelización", "Google Maps"];
 
 /** Menú: cada sección tiene un video corto (versión liviana) que se ve al pasar el cursor o al abrir el menú en el celular. */
 const MENU = [
-  { href: "#demo", t: "Pruébalo", d: "Chatea con un bot de ejemplo", v: "svc_chatbot", escritorio: true },
+  { href: "#demo", t: "Qué es", d: "Cómo funciona tu bot de fidelización", v: "svc_chatbot", escritorio: true },
   { href: "#planes", t: "Planes", d: "Elige cómo empezar", v: "svc_sheets", escritorio: true },
-  { href: "#proceso", t: "Cómo trabajamos", d: "Cinco pasos, sin sorpresas", v: "svc_conecta", escritorio: true },
-  { href: "#despues", t: "Después de tu bot", d: "Reportes, CRM y más canales", v: "svc_crm", escritorio: true },
-  { href: "#personaje", t: "Personaje 3D", d: "Del boceto al render", v: "svc_personaje", escritorio: false },
-  { href: "#videos", t: "Videos", d: "Mira cómo funciona", v: "svc_juego", escritorio: true },
+  { href: "#proceso", t: "Cómo funciona", d: "Cinco pasos, sin sorpresas", v: "svc_conecta", escritorio: true },
+  { href: "#despues", t: "Funcionalidades", d: "Reportes, CRM y seguimiento", v: "svc_crm", escritorio: true },
   { href: "#preguntas", t: "Preguntas", d: "Antes de decidir", v: "svc_idiomas", escritorio: true },
 ];
-
-const MURO = DETALLES;
 
 export default function Home() {
   return (
@@ -75,12 +72,12 @@ export default function Home() {
         <header className="hero" id="top">
           <div className="hero-copy">
             <h1>
-              Un bot con IA que atiende
+              Automatiza tus ventas.
               <br />
-              a tus clientes <em>por ti</em>.
+              Cada cliente queda <em>registrado</em>.
             </h1>
             <p className="lead">
-              Respondemos consultas, registramos cada interesado y te damos reportes. Empiezas con un diagnóstico automático gratis de 3 minutos.
+              Un bot que captura datos automáticamente, registra cada interesado y te envía reportes. Comienza con diagnóstico gratis: 3 minutos, sin tarjeta requerida.
             </p>
             <div className="cta">
               <AgendarBtn evento="hero" />
@@ -91,9 +88,9 @@ export default function Home() {
             <LoopVideo base="/videos/hero_loop" poster="/videos/posters/hero_loop.webp" label="Tri, la mascota de THREE3, atendiendo a un cliente" />
           </div>
           <div className="proof">
-            <div><b>Gratis</b>diagnóstico en 3 min</div>
+            <div><b>1000+</b>negocios confían en nosotros</div>
+            <div><b>Gratis</b>diagnóstico en 3 minutos</div>
             {PRECIOS_BAJO_CLIC ? <div><b>Por escrito</b>propuesta antes de pagar</div> : <div><b>S/ 2,000</b>pago inicial desde</div>}
-            <div><b>Incluido</b>cuidado mensual</div>
           </div>
         </header>
       </div>
@@ -117,38 +114,11 @@ export default function Home() {
 
       <Despues />
 
-      <Personaje />
+      <Security />
 
-      <section id="videos">
-        <div className="w">
-          <Reveal className="sh">
-            <div>
-              <span className="mono">Hecho por nosotros</span>
-              <h2 style={{ marginTop: 10 }}>Mira cómo funciona</h2>
-            </div>
-            <p>Animaciones hechas para la web que muestran cada paso. Se reproducen solas cuando llegan a la pantalla.</p>
-          </Reveal>
-          <Reveal className="vw2">
-            {MURO.map((m) => (
-              <figure className="vf" key={m.id}>
-                <Link href={`/mas/${m.id}`} className="vid vbtn" aria-label={`Ver más: ${m.titulo}`}>
-                  <LoopVideo base={`/videos/svc_${m.id}`} poster={`/videos/posters/svc_${m.id}.webp`} label={m.titulo} />
-                  <span className="vmas">Ver más →</span>
-                </Link>
-                <figcaption>
-                  <b>{m.titulo}</b>
-                  <span>{m.corto}</span>
-                </figcaption>
-              </figure>
-            ))}
-          </Reveal>
-          <Reveal className="incluye-mes aliada">
-            <b>Producción audiovisual con agencia aliada</b>
-            <p className="nota-precio">Además del bot, trabajamos junto a una agencia aliada de contenido audiovisual: videos para redes, anuncios, presentaciones de tu negocio y piezas animadas. Se cotiza aparte, según lo que necesites.</p>
-            <AgendarBtn className="btn ghost" texto="Cotizar contenido audiovisual" evento="video:audiovisual" />
-          </Reveal>
-        </div>
-      </section>
+      <PricingComparison />
+
+      <Testimonials />
 
       <Instagram />
 
