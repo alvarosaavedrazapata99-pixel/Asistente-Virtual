@@ -1,0 +1,29 @@
+{
+  "name": "tree-coffee",
+  "version": "2.2.0",
+  "description": "Landing page para cafeterías - Reels + Recompra",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "echo 'Static site - no build needed'",
+    "test": "node --test __tests__/validation.test.js __tests__/rateLimit.test.js __tests__/errors.test.js"
+  },
+  "keywords": [
+    "three3",
+    "reels",
+    "cafeteria",
+    "lima"
+  ],
+  "dependencies": {
+    "@supabase/supabase-js": "^2.38.0",
+    "dotenv": "^16.3.1",
+    "resend": "^6.42.0",
+    "zod": "^4.6.7"
+  },
+  "author": "THREE3 Agency",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
