@@ -189,9 +189,9 @@ export default function Home() {
 
                 <div className="cta-dual">
                   <AgendarBtn evento="hero-primary" />
-                  <button className="btn-secondary" onClick={() => {}}>
-                    Ver demo en vivo
-                  </button>
+                  <Link href="https://treecoffee.three3agency.com" className="btn-secondary">
+                    Ver demo en vivo →
+                  </Link>
                 </div>
 
                 {/* Trust Signals (Stripe-style) */}
@@ -337,6 +337,11 @@ export default function Home() {
               </p>
               <div className="cta-final">
                 <AgendarBtn evento="final-primary" />
+                <div style={{ marginTop: "12px" }}>
+                  <Link href="https://treecoffee.three3agency.com" className="btn-secondary">
+                    O prueba la demo interactiva primero
+                  </Link>
+                </div>
               </div>
             </Reveal>
           </div>
