@@ -77,149 +77,81 @@ export default function Home() {
       {/* Progress Bar */}
       <div className="progreso" aria-hidden="true" />
 
-      {/* Navigation (Stripe-style: clean, minimal) */}
-      <nav aria-label="Principal" className="nav-premium">
-        <div className="navprev" id="navprev" hidden aria-hidden="true">
-          <video muted loop playsInline preload="none" />
-          <p />
-        </div>
-
-        <div className="w nav-in">
-          <a className="brand" href="#top">
-            <img alt="THREE3" src="/assets/logo.webp" width={34} height={34} />
+      {/* Navigation - Clean & Simple (WLKR-inspired) */}
+      <nav className="nav-wlkr">
+        <div className="nav-wlkr-wrapper">
+          <a className="nav-brand" href="#top">
+            <img alt="THREE3" src="/assets/logo.webp" width={28} height={28} />
             THREE3
           </a>
 
-          <div className="links">
+          <div className="nav-links">
             {MENU.filter((m) => m.escritorio).map((m) => (
-              <a
-                key={m.href}
-                href={m.href}
-                data-prev={m.v}
-                data-desc={m.d}
-                className="nav-link"
-              >
+              <a key={m.href} href={m.href} className="nav-item">
                 {m.t}
               </a>
             ))}
           </div>
 
-          <div className="nav-act">
-            <AgendarBtn evento="nav" corto="Comenzar" />
-            <button
-              type="button"
-              className="burger"
-              id="burger"
-              aria-expanded="false"
-              aria-controls="menu"
-              aria-label="Abrir menú"
-            >
-              <span />
-              <span />
-              <span />
-            </button>
-          </div>
-        </div>
-
-        {/* Mobile Menu */}
-        <div className="menu" id="menu" hidden>
-          <div className="w">
-            {MENU.map((m, i) => (
-              <a
-                key={m.href}
-                href={m.href}
-                className="mi"
-                style={{ "--i": i } as React.CSSProperties}
-              >
-                <video
-                  className="mthumb"
-                  muted
-                  loop
-                  playsInline
-                  preload="none"
-                  data-v={m.v}
-                  aria-hidden="true"
-                  tabIndex={-1}
-                />
-                <span>
-                  <b>{m.t}</b>
-                  <small>{m.d}</small>
-                </span>
-              </a>
-            ))}
-            <a
-              href="#instagram"
-              className="mi mi-s"
-              style={{ "--i": MENU.length } as React.CSSProperties}
-            >
-              <span>
-                <b>Instagram</b>
-              </span>
-            </a>
-            <Link
-              href="/legal"
-              className="mi mi-s"
-              style={{ "--i": MENU.length + 1 } as React.CSSProperties}
-            >
-              <span>
-                <b>Legal</b>
-              </span>
-            </Link>
-          </div>
+          <AgendarBtn evento="nav" corto="Comenzar" />
         </div>
       </nav>
 
       <main>
-        <div className="w">
-          {/* HERO: Rediseño Premium (Loom-style) */}
-          <header className="hero-premium" id="top">
-            <div className="hero-content">
-              <div className="hero-copy">
-                <span className="kicker">Fidelización Automática</span>
-                <h1>
-                  Automatiza tus ventas.
-                  <br />
-                  <em>Cada cliente es recurrente.</em>
-                </h1>
-                <p className="lead-premium">
-                  Un bot de IA que captura datos, registra interesados y te
-                  envía reportes. Comienza hoy con diagnóstico gratis en 3
-                  minutos. Sin tarjeta requerida.
-                </p>
+        {/* HERO - WLKR Style: Centered, Clean, Powerful */}
+        <header className="hero-wlkr" id="top">
+          {/* Left Visual */}
+          <div className="hero-visual hero-visual-left">
+            <LoopVideo
+              base="/videos/hero_loop"
+              poster="/videos/posters/hero_loop.webp"
+              label="Bot respondiendo"
+            />
+          </div>
 
-                <div className="cta-dual">
-                  <AgendarBtn evento="hero-primary" />
-                  <Link href="https://treecoffee.three3agency.com" className="btn-secondary">
-                    Ver demo en vivo →
-                  </Link>
-                </div>
+          {/* Center Content */}
+          <div className="hero-content-wlkr">
+            <span className="hero-kicker">● FIDELIZACIÓN AUTOMÁTICA</span>
 
-                {/* Trust Signals (Stripe-style) */}
-                <div className="trust-signals">
-                  {STATS.map((stat, i) => (
-                    <div key={i} className="signal">
-                      <div className="number">{stat.number}</div>
-                      <div className="label">{stat.label}</div>
-                    </div>
-                  ))}
-                </div>
-              </div>
+            <h1 className="hero-title">
+              Automatiza tus ventas.
+              <br />
+              <em>Cada cliente es recurrente.</em>
+            </h1>
 
-              {/* Hero Media: Video optimizado */}
-              <div className="hero-media-premium">
-                <LoopVideo
-                  base="/videos/hero_loop"
-                  poster="/videos/posters/hero_loop.webp"
-                  label="Bot en acción atendiendo cliente"
-                />
-                <div className="video-overlay" />
-              </div>
+            <p className="hero-subtitle">
+              Un bot de IA que captura datos, registra interesados y te envía reportes.
+              <br />
+              Comienza hoy con diagnóstico gratis en 3 minutos. Sin tarjeta requerida.
+            </p>
+
+            <div className="hero-cta-wlkr">
+              <AgendarBtn evento="hero-primary" />
+              <Link href="https://treecoffee.three3agency.com" className="btn-secondary">
+                Ver demo en vivo →
+              </Link>
             </div>
 
-            {/* Gradient Background */}
-            <div className="hero-gradient" />
-          </header>
-        </div>
+            {/* Stats */}
+            <div className="hero-stats">
+              {STATS.map((stat, i) => (
+                <div key={i} className="stat">
+                  <div className="stat-number">{stat.number}</div>
+                  <div className="stat-label">{stat.label}</div>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          {/* Right Visual */}
+          <div className="hero-visual hero-visual-right">
+            <LoopVideo
+              base="/videos/hero_loop"
+              poster="/videos/posters/hero_loop.webp"
+              label="Sistema en acción"
+            />
+          </div>
+        </header>
 
         {/* Marquee: Scroll infinito (Stripe-style) */}
         <div className="mq-premium" aria-hidden="true">
