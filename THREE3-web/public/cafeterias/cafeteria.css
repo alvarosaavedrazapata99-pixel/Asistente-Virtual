@@ -18,7 +18,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:6
 .btn.accent{background:var(--accent);color:#fff}
 .pill{display:inline-block;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--mut);border:1px solid var(--line);padding:7px 14px;border-radius:999px}
 section{padding:110px 0;border-bottom:1px solid var(--line)}
-.hero{text-align:center;padding:90px 0 70px;background:linear-gradient(rgba(0,0,0,.15),rgba(0,0,0,.1) 60%,rgba(0,0,0,.55) 92%,#000),url(/assets/images/p1.jpg) center bottom/cover #000}
+.hero{text-align:center;padding:90px 0 70px;background:linear-gradient(rgba(0,0,0,.15),rgba(0,0,0,.1) 60%,rgba(0,0,0,.55) 92%,#000),url(/cafeterias/images/p1.jpg) center bottom/cover #000}
 .hero h1{font-size:clamp(40px,6.6vw,88px);line-height:1.02;text-wrap:balance;max-width:980px;margin-left:auto!important;margin-right:auto!important;font-weight:600;letter-spacing:-.03em;margin:26px 0 22px}
 .hero p{color:var(--mut);max-width:560px;margin:0 auto 34px;font-size:17px}
 .hero .subtext{font-size:15px;color:var(--accent);margin-bottom:20px;font-weight:500}
@@ -59,7 +59,7 @@ summary{cursor:pointer;font-size:18px;font-weight:500;list-style:none;display:fl
 summary:hover{color:var(--accent)}
 summary::after{content:'+';color:var(--mut)}details[open] summary::after{content:'–'}
 details p{color:var(--mut);margin-top:12px;max-width:760px}
-.final{text-align:center;border-bottom:none;background:radial-gradient(ellipse 45% 70% at 50% 50%,rgba(0,0,0,.55),rgba(0,0,0,0) 100%),url(/assets/images/p5.jpg) center/cover #000}
+.final{text-align:center;border-bottom:none;background:radial-gradient(ellipse 45% 70% at 50% 50%,rgba(0,0,0,.55),rgba(0,0,0,0) 100%),url(/cafeterias/images/p5.jpg) center/cover #000}
 footer{padding:40px 0;color:var(--mut);font-size:13px;border-top:1px solid var(--line)}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 .reveal{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}

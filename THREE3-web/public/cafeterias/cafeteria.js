@@ -7,18 +7,26 @@ document.querySelectorAll('a[href*="wa.me"]').forEach(a=>{if(!validateWhatsAppUR
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 ;
-/* Captura de leads */
+/* Captura de datos y salto a WhatsApp con el mensaje ya armado (nombre, negocio, empresa). */
 (function(){
-const modal=document.getElementById('captureModal'),form=document.getElementById('captureFormEl'),email=document.getElementById('captureEmail'),phone=document.getElementById('capturePhone'),business=document.getElementById('captureBusiness'),submit=document.getElementById('captureSubmit'),msg=document.getElementById('captureMsg'),close=document.getElementById('captureClose');
-function open(){modal.setAttribute('aria-hidden','false');email.focus();}
+const NUM='51934467321';
+const modal=document.getElementById('captureModal'),form=document.getElementById('captureFormEl'),nameI=document.getElementById('captureName'),business=document.getElementById('captureBusiness'),company=document.getElementById('captureCompany'),msg=document.getElementById('captureMsg'),close=document.getElementById('captureClose');
+let intent='quiero agendar una llamada';
+function open(){modal.setAttribute('aria-hidden','false');nameI.focus();}
 function closeModal(){modal.setAttribute('aria-hidden','true');form.reset();msg.textContent='';msg.className='captureMsg';}
-/* Los botones 'Agendar' van directo a WhatsApp (sin formulario intermedio). */
+function intentOf(a){try{const t=new URL(a.href).searchParams.get('text')||'';return t.replace(/^Hola THREE3,\s*/i,'').trim()||intent;}catch(e){return intent;}}
+document.querySelectorAll('a[href*="wa.me/'+NUM+'"]').forEach(a=>{a.addEventListener('click',function(e){e.preventDefault();intent=intentOf(a);open();});});
 close.addEventListener('click',closeModal);
 document.querySelector('.captureOverlay').addEventListener('click',closeModal);
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&modal.getAttribute('aria-hidden')==='false')closeModal();});
-form.addEventListener('submit',async function(e){e.preventDefault();submit.disabled=true;msg.textContent='Enviando...';msg.className='captureMsg';
-try{const response=await fetch('/api/leads',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:email.value.trim(),phone:phone.value.trim(),business:business.value.trim(),source:'web'})});
-const data=await response.json();if(response.ok){msg.textContent='✓ Listo! Te contactaremos pronto.';msg.className='captureMsg success';form.reset();setTimeout(closeModal,2500);}else{msg.textContent='✗ '+data.error;msg.className='captureMsg error';}}catch(error){console.error(error);msg.textContent='✗ Error de conexión';msg.className='captureMsg error';}finally{submit.disabled=false;}});
+form.addEventListener('submit',function(e){e.preventDefault();
+const n=nameI.value.trim().replace(/\s+/g,' '),b=business.value.trim().replace(/\s+/g,' '),c=company.value.trim().replace(/\s+/g,' ');
+if(n.length<2||b.length<2){msg.textContent='Completa tu nombre y el de tu negocio.';msg.className='captureMsg error';return;}
+const texto='Hola THREE3, soy '+n+', de '+b+(c?' (empresa: '+c+')':'')+'. '+intent.charAt(0).toUpperCase()+intent.slice(1).replace(/[.\s]+$/,'')+'.';
+const url='https://wa.me/'+NUM+'?text='+encodeURIComponent(texto);
+msg.textContent='Abriendo WhatsApp…';msg.className='captureMsg success';
+const w=window.open(url,'_blank','noopener');if(!w){location.href=url;}
+setTimeout(closeModal,1500);});
 })();
 ;
 (function(){

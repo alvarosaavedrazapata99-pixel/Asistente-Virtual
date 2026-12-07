@@ -16,7 +16,7 @@
 <title>Three Coffee | Reels de café + sistema de recompra para cafeterías</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;800&family=Fraunces:ital,opsz,wght@1,9..144,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/cafeterias/cafeteria.css?v=3"></head>
+<link rel="stylesheet" href="/cafeterias/cafeteria.css?v=4"></head>
 <body><a class="tc-back" href="/"><span>←</span> THREE3 · Volver a la página principal</a>
 <nav><div class="wrap">
   <a href="#" class="brand">THREE3<sup>®</sup></a>
@@ -145,18 +145,18 @@
   <div class="captureOverlay"></div>
   <div class="captureForm">
     <button id="captureClose" aria-label="Cerrar formulario" type="button" class="captureCloseBtn">✕</button>
-    <h3 id="captureTitle">Agendar diagnóstico gratis 🎯</h3>
-    <p>3 minutos · Sin compromiso · Mándanos una foto de tu bebida</p>
+    <h3 id="captureTitle">Agenda tu llamada privada</h3>
+    <p>Cuéntanos quién eres y te escribimos por WhatsApp con tus datos ya cargados.</p>
     <form id="captureFormEl" novalidate>
-      <input type="email" id="captureEmail" placeholder="tu@email.com" required aria-label="Correo electrónico">
-      <input type="tel" id="capturePhone" placeholder="+51 9 1234 5678" required aria-label="Teléfono">
-      <input type="text" id="captureBusiness" placeholder="Nombre de tu cafetería" required aria-label="Nombre del negocio">
-      <button type="submit" class="btn accent" id="captureSubmit">Agendar ahora →</button>
+      <input type="text" id="captureName" placeholder="Tu nombre" required maxlength="60" autocomplete="name" aria-label="Tu nombre">
+      <input type="text" id="captureBusiness" placeholder="Nombre de tu cafetería o negocio" required maxlength="80" aria-label="Nombre del negocio">
+      <input type="text" id="captureCompany" placeholder="Empresa para la que trabajas (opcional)" maxlength="80" aria-label="Empresa (opcional)">
+      <button type="submit" class="btn accent" id="captureSubmit">Continuar a WhatsApp →</button>
       <p id="captureMsg" class="captureMsg"></p>
     </form>
   </div>
 </div>
 
 <div id="lb" aria-hidden="true" role="dialog" aria-modal="true"><canvas id="lbs" aria-hidden="true"></canvas><button id="lbx" aria-label="Cerrar galería" type="button">✕</button><button class="lbn" id="lbp" aria-label="Imagen anterior" type="button">‹</button><button class="lbn" id="lbn" aria-label="Imagen siguiente" type="button">›</button><figure><img id="lbi" alt=""><figcaption id="lbc"></figcaption></figure></div>
-<script src="/cafeterias/cafeteria.js?v=3" defer></script></body>
+<script src="/cafeterias/cafeteria.js?v=4" defer></script></body>
 </html>
