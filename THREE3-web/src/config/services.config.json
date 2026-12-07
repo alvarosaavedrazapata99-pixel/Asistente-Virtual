@@ -1,0 +1,16 @@
+{
+  "_nota": "Precios HIPOTESIS v2 (30 oct 2026), alineados con referencias de mercado peruano. Validar con 3 cotizaciones reales antes de publicar. Mientras 'publicar' sea false la web muestra 'Cotizar'. Referencias: KOM Agencia Digital (jun 2026): caso simple S/ 3,000-6,000; flujo de atencion completo S/ 8,000-15,000; integracion CRM S/ 4,000-15,000; mantenimiento S/ 500-2,000/mes. WhatsApp API ~US$ 0.05 por conversacion. Personaje 3D estilizado desde ~US$ 2,000 en estudio (pixune.com); freelance mucho menos.",
+  "moneda_base": "PEN",
+  "tipo_cambio_usd": 3.4,
+  "posicionamiento": "Precio de lanzamiento ~30-40% bajo agencias, con portafolio propio. Subir cuando haya 3 casos reales.",
+  "servicios": [
+    {"id":"sheets","nombre":"Base maestra en Sheets","desde_pen":500,"entrega":"2-3 dias","publicar":false},
+    {"id":"leads","nombre":"Flujo de captacion de leads","desde_pen":1500,"mensual_pen":200,"entrega":"3-5 dias","publicar":false},
+    {"id":"crm","nombre":"CRM (configuracion e integracion)","desde_pen":2500,"mensual_pen":300,"entrega":"5-10 dias","publicar":false},
+    {"id":"chatbot","nombre":"Chatbot web + WhatsApp (caso simple)","desde_pen":3000,"mensual_pen":300,"entrega":"5-10 dias","nota":"Costos de WhatsApp (Meta) y de IA van aparte segun volumen","publicar":false},
+    {"id":"pack-automatiza","nombre":"Pack Chatbot + CRM + Leads","desde_pen":5500,"mensual_pen":500,"entrega":"15-20 dias","nota":"Mercado: S/ 8,000-15,000 por flujo completo","publicar":false},
+    {"id":"personaje-basico","nombre":"Personaje 3D basico (boceto, render, turntable, licencia)","desde_pen":900,"entrega":"5-7 dias","publicar":false},
+    {"id":"personaje-completo","nombre":"Personaje 3D completo (rig, expresiones, GLB)","desde_pen":2500,"entrega":"10-14 dias","publicar":false},
+    {"id":"videojuego","nombre":"Videojuego a medida (web, alcance cerrado)","desde_pen":3500,"entrega":"10-20 dias","nota":"con revision humana","publicar":false}
+  ]
+}

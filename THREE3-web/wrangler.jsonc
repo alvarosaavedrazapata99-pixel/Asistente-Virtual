@@ -1,0 +1,18 @@
+{
+  "name": "three3-web",
+  "main": "worker/index.ts",
+  "compatibility_date": "2025-09-01",
+  "assets": {
+    "directory": "./out",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+  "keep_vars": true,
+  "vars": {
+    "ENTORNO": "produccion",
+    "SITE_URL": "https://www.three3agency.com",
+    "SUPABASE_URL": "https://etpxphnlvcrmelxkszat.supabase.co",
+    "WHATSAPP_HUMANO": "51934467321"
+  },
+  "observability": { "enabled": true }
+}
