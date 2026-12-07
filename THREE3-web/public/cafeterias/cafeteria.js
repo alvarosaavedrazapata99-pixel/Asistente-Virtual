@@ -12,7 +12,7 @@ document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 const modal=document.getElementById('captureModal'),form=document.getElementById('captureFormEl'),email=document.getElementById('captureEmail'),phone=document.getElementById('capturePhone'),business=document.getElementById('captureBusiness'),submit=document.getElementById('captureSubmit'),msg=document.getElementById('captureMsg'),close=document.getElementById('captureClose');
 function open(){modal.setAttribute('aria-hidden','false');email.focus();}
 function closeModal(){modal.setAttribute('aria-hidden','true');form.reset();msg.textContent='';msg.className='captureMsg';}
-document.querySelectorAll('a[href*="wa.me/51934467321"]').forEach(a=>{a.addEventListener('click',function(e){if(e.target.textContent.includes('Agendar')||e.target.textContent.includes('Pedir')){e.preventDefault();open();}});});
+/* Los botones 'Agendar' van directo a WhatsApp (sin formulario intermedio). */
 close.addEventListener('click',closeModal);
 document.querySelector('.captureOverlay').addEventListener('click',closeModal);
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&modal.getAttribute('aria-hidden')==='false')closeModal();});
