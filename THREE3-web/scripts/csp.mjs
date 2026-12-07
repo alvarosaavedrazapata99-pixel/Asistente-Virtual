@@ -45,7 +45,7 @@ let t = `/*
   Cache-Control: public, max-age=604800
 
 /cafeterias/*
-  Cache-Control: public, max-age=604800
+  Cache-Control: public, max-age=3600, must-revalidate
 
 /pagar*
   Referrer-Policy: no-referrer

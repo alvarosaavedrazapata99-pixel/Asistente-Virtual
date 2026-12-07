@@ -11,7 +11,7 @@ copyFileSync(new URL("./enlace/site.js", import.meta.url), join(salida, "site.js
 const INICIO = [{ src: "/site.js" }, { src: "/activar.js" }, { src: "/ui.js" }, { src: "/demo.js" }, { src: "/widget.js", attrs: 'data-cliente="three3"' }];
 const porPagina = (ruta) => {
   if (ruta === "index.html") return INICIO;
-  if (ruta === "cafeterias.html") return [{ src: "/cafeterias/cafeteria.js" }];
+  if (ruta === "cafeterias.html") return [{ src: "/cafeterias/cafeteria.js?v=3" }];
   if (ruta === "ig.html" || ruta.startsWith("ig/")) return [{ src: "/eventos.js" }];
   if (ruta === "pagar.html" || ruta.startsWith("pagar/")) return [{ src: "/pagar.js" }];
   if (ruta === "diagnostico.html") return [{ src: "/diagnostico-core.js" }, { src: "/diagnostico.js" }];
