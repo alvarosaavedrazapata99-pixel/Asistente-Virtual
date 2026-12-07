@@ -427,6 +427,46 @@ input:focus-visible {
   }
 }
 
+/* Leads Sheet Section */
+.leads-sheet-section {
+  padding: 84px 0;
+  border-top: 1px solid var(--line);
+}
+
+.leads-sheet-section .section-header {
+  margin-bottom: 48px;
+}
+
+.sheet-container {
+  position: relative;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  overflow: hidden;
+  background: var(--panel);
+  box-shadow: 0 20px 50px -20px rgba(25, 227, 255, 0.1);
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.sheet-container:hover {
+  border-color: var(--cy);
+  box-shadow: 0 20px 50px -20px rgba(25, 227, 255, 0.2);
+}
+
+.sheet-container iframe {
+  display: block;
+  border: none;
+}
+
+@media (max-width: 768px) {
+  .sheet-container {
+    border-radius: 12px;
+  }
+
+  .sheet-container iframe {
+    height: 400px !important;
+  }
+}
+
 /* Print styles */
 @media print {
   .nav-premium,

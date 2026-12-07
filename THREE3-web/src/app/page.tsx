@@ -303,6 +303,27 @@ export default function Home() {
         {/* Demo Section */}
         <Demo />
 
+        {/* Live Leads Sheet Section */}
+        <section id="leads-demo" className="leads-sheet-section">
+          <div className="w">
+            <Reveal className="section-header">
+              <span className="mono">Resultados en Vivo</span>
+              <h2>Leads capturados en tiempo real</h2>
+              <p>Mira cómo nuestro sistema registra y organiza clientes automáticamente</p>
+            </Reveal>
+
+            <div className="sheet-container">
+              <iframe
+                src="https://docs.google.com/spreadsheets/d/1X4H635CpZhMyhTCN5agcweoEz6YTlRk66j00m_x2GQ8/edit?usp=sharing"
+                width="100%"
+                height="600"
+                frameBorder="0"
+                title="THREE3 - Demo Leads en Vivo"
+              />
+            </div>
+          </div>
+        </section>
+
         {/* Pricing: Tabla + Comparison */}
         <Planes />
         <PricingComparison />
