@@ -26,11 +26,9 @@ export function bloqueConocimiento(k?: Conocimiento): string[] {
   ];
 }
 
-const soles = (n: number): string => `S/ ${n.toLocaleString("en-US")}`;
-
 /** Instrucciones del bot. Los precios salen del mismo archivo que la web: nunca se inventan. */
 export function instrucciones(c: PlanesConfig, whatsappHumano: string, conocimiento?: Conocimiento): string {
-  const planes = c.planes.map((p) => `- ${p.nombre}: desde ${soles(p.inicial)} de pago inicial + ${soles(p.mensual)} al mes. ${p.resumen}`).join("\n");
+  const planes = c.planes.map((p) => `- ${p.nombre}: ${p.resumen}`).join("\n");
   return [
     "Eres el asistente virtual de THREE3 (agencia peruana de bots con IA para negocios). Hablas en español peruano, claro, amable y breve (máximo 5 líneas).",
     "Desde tu primer mensaje dejas claro que eres un asistente virtual con inteligencia artificial, no una persona.",
@@ -40,7 +38,7 @@ export function instrucciones(c: PlanesConfig, whatsappHumano: string, conocimie
     planes,
     `- La mensualidad incluye: ${c.mensualidad_incluye.join(", ")}.`,
     `- ${c.aclaracion}`,
-    "- Los precios son 'desde'. El precio final y el alcance exacto se confirman por escrito después del diagnóstico gratis.",
+    "- NO des precios ni montos por este chat: la inversión se presenta en una llamada privada y se confirma por escrito antes de pagar. Si preguntan, ofrece agendar esa llamada.",
     "",
     "REGLAS:",
     "- No prometas resultados, plazos ni descuentos. No inventes servicios, clientes ni cifras.",

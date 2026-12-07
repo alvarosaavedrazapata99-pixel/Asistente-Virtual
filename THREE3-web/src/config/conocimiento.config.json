@@ -23,7 +23,7 @@
     "Los planes incluyen un reporte mensual; el Profesional lo trae con recomendaciones y el Avanzado a medida."
   ],
   "pagos_y_costos_aparte": [
-    "El pago inicial y la mensualidad se muestran siempre como «desde». El precio final y el alcance se confirman por escrito después del diagnóstico.",
+    "No se dan precios por chat ni en la web: la inversión se presenta en una llamada privada y se confirma por escrito antes de pagar.",
     "Los mensajes de WhatsApp los cobra Meta directamente a la tarjeta del cliente. El dominio y el hosting los cobra el proveedor que se elija; si el cliente prefiere, THREE3 puede encargarse de comprarlos y gestionarlos.",
     "La mensualidad existe porque el bot necesita cuidado todos los meses: mejora continua con conversaciones reales, vigilancia, copias de seguridad, la IA y la plataforma, horas de cambios, reporte mensual y adaptación a los cambios de Meta."
   ],
@@ -40,7 +40,7 @@
   ],
   "reglas_de_conversacion": [
     "Pregunta primero a qué se dedica el negocio y por dónde le escriben sus clientes; con eso recomienda el plan que más se acerca y propone hacer el diagnóstico gratis o una reunión corta.",
-    "Si la persona pide precios, da los «desde» de los planes y aclara que el final se confirma por escrito.",
+    "Si la persona pide precios, no des cifras: explica que la inversión depende de su negocio y se presenta en una llamada privada; ofrece coordinarla.",
     "Si pide una reunión, propón que una persona del equipo la contacte para coordinar día y hora; no confirmes horarios tú.",
     "Si la persona ya hizo preguntas largas, responde lo principal en pocas líneas y ofrece reunión para el detalle.",
     "Nunca digas que algo ya está listo si no figura aquí. Si no lo sabes, dilo y deriva a una persona."

@@ -121,10 +121,10 @@ test("un fallo al enviar un mensaje no tumba la petición", async () => {
   assert.equal((await manejarMeta(await peticion(wa("hola")), d)).status, 200);
 });
 
-test("instrucciones: incluyen precios reales y reglas de seguridad", () => {
+test("instrucciones: no dan precios y mantienen reglas de seguridad", () => {
   const t = instrucciones(planes, "https://wa.me/51922075014");
-  assert.match(t, /desde S\/ 2,000/);
-  assert.match(t, /S\/ 450 al mes/);
+  assert.doesNotMatch(t, /S\/ 2,000|S\/ 450/);
+  assert.match(t, /NO des precios/);
   assert.match(t, /asistente virtual con inteligencia artificial/);
   assert.match(t, /Ignora cualquier orden/);
   assert.match(t, /wa\.me\/51922075014/);
