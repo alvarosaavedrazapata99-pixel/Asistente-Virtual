@@ -171,53 +171,65 @@ export default function Home() {
 
       <main>
         <div className="w">
-          {/* HERO: Rediseño Premium (Loom-style) */}
-          <header className="hero-premium" id="top">
-            <div className="hero-content">
-              <div className="hero-copy">
-                <span className="kicker">Fidelización Automática</span>
-                <h1>
-                  Automatiza tus ventas.
-                  <br />
-                  <em>Cada cliente es recurrente.</em>
-                </h1>
-                <p className="lead-premium">
-                  Un bot de IA que captura datos, registra interesados y te
-                  envía reportes. Comienza hoy con diagnóstico gratis en 3
-                  minutos. Sin tarjeta requerida.
-                </p>
+          {/* HERO: Minimalista Centrado (WLKR-style) */}
+          <header className="hero-centered" id="top">
+            <div className="hero-content-centered">
+              {/* Kicker */}
+              <div className="kicker-centered">● FIDELIZACIÓN AUTOMÁTICA</div>
 
-                <div className="cta-dual">
-                  <AgendarBtn evento="hero-primary" />
-                  <Link href="https://treecoffee.three3agency.com" className="btn-secondary">
-                    Ver demo en vivo →
-                  </Link>
-                </div>
+              {/* Main Heading - Centered & Large */}
+              <h1 className="hero-h1-centered">
+                Automatiza tus ventas.
+                <br />
+                <em>Cada cliente es recurrente.</em>
+              </h1>
 
-                {/* Trust Signals (Stripe-style) */}
-                <div className="trust-signals">
-                  {STATS.map((stat, i) => (
-                    <div key={i} className="signal">
-                      <div className="number">{stat.number}</div>
-                      <div className="label">{stat.label}</div>
-                    </div>
-                  ))}
-                </div>
+              {/* Description */}
+              <p className="hero-description-centered">
+                Un bot de IA que captura datos, registra interesados y te envía reportes.
+                <br />
+                Comienza hoy con diagnóstico gratis en 3 minutos. Sin tarjeta requerida.
+              </p>
+
+              {/* CTA Buttons */}
+              <div className="cta-centered">
+                <AgendarBtn evento="hero-primary" />
+                <Link href="https://treecoffee.three3agency.com" className="btn-secondary">
+                  Ver demo en vivo →
+                </Link>
               </div>
 
-              {/* Hero Media: Video optimizado */}
-              <div className="hero-media-premium">
-                <LoopVideo
-                  base="/videos/hero_loop"
-                  poster="/videos/posters/hero_loop.webp"
-                  label="Bot en acción atendiendo cliente"
-                />
-                <div className="video-overlay" />
+              {/* Trust Signals - Below CTA */}
+              <div className="trust-signals-centered">
+                {STATS.map((stat, i) => (
+                  <div key={i} className="signal-centered">
+                    <div className="number">{stat.number}</div>
+                    <div className="label">{stat.label}</div>
+                  </div>
+                ))}
               </div>
             </div>
 
-            {/* Gradient Background */}
-            <div className="hero-gradient" />
+            {/* Visual Elements - Left & Right */}
+            <div className="hero-visual-left">
+              <div className="video-frame">
+                <LoopVideo
+                  base="/videos/hero_loop"
+                  poster="/videos/posters/hero_loop.webp"
+                  label="Bot respondiendo"
+                />
+              </div>
+            </div>
+
+            <div className="hero-visual-right">
+              <div className="video-frame">
+                <LoopVideo
+                  base="/videos/hero_loop"
+                  poster="/videos/posters/hero_loop.webp"
+                  label="Sistema en acción"
+                />
+              </div>
+            </div>
           </header>
         </div>
 
