@@ -427,43 +427,82 @@ input:focus-visible {
   }
 }
 
-/* Leads Sheet Section */
-.leads-sheet-section {
+/* Leads CTA Section */
+.leads-cta-section {
   padding: 84px 0;
   border-top: 1px solid var(--line);
 }
 
-.leads-sheet-section .section-header {
+.leads-cta-section .section-header {
   margin-bottom: 48px;
 }
 
-.sheet-container {
-  position: relative;
+.cta-leads {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  margin-bottom: 48px;
+}
+
+.leads-benefit {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 32px 24px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  transition: border-color 0.3s, transform 0.3s, box-shadow 0.3s;
+}
+
+.leads-benefit:hover {
+  border-color: var(--cy);
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px -8px rgba(25, 227, 255, 0.15);
+}
+
+.leads-benefit .icon {
+  font-size: 32px;
+  display: inline-block;
+}
+
+.leads-benefit h3 {
+  font: 600 18px var(--b);
+  margin: 0;
+  color: var(--fg);
+}
+
+.leads-benefit p {
+  font-size: 14px;
+  color: var(--mute);
+  margin: 0;
+  line-height: 1.6;
+}
+
+.cta-leads-action {
+  text-align: center;
+  padding: 48px 32px;
+  background: linear-gradient(160deg, rgba(30, 107, 255, 0.08), rgba(25, 227, 255, 0.04));
   border: 1px solid var(--line);
   border-radius: 20px;
-  overflow: hidden;
-  background: var(--panel);
-  box-shadow: 0 20px 50px -20px rgba(25, 227, 255, 0.1);
-  transition: border-color 0.3s, box-shadow 0.3s;
 }
 
-.sheet-container:hover {
-  border-color: var(--cy);
-  box-shadow: 0 20px 50px -20px rgba(25, 227, 255, 0.2);
-}
-
-.sheet-container iframe {
-  display: block;
-  border: none;
+.cta-leads-action p {
+  font-size: 16px;
+  color: var(--mute);
+  margin: 0 0 24px 0;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 @media (max-width: 768px) {
-  .sheet-container {
-    border-radius: 12px;
+  .cta-leads {
+    grid-template-columns: 1fr;
   }
 
-  .sheet-container iframe {
-    height: 400px !important;
+  .cta-leads-action {
+    padding: 32px 24px;
   }
 }
 

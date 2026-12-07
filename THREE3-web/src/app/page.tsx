@@ -303,23 +303,38 @@ export default function Home() {
         {/* Demo Section */}
         <Demo />
 
-        {/* Live Leads Sheet Section */}
-        <section id="leads-demo" className="leads-sheet-section">
+        {/* Live Leads CTA Section */}
+        <section id="leads-demo" className="leads-cta-section">
           <div className="w">
             <Reveal className="section-header">
               <span className="mono">Resultados en Vivo</span>
-              <h2>Leads capturados en tiempo real</h2>
-              <p>Mira cómo nuestro sistema registra y organiza clientes automáticamente</p>
+              <h2>Sistema de Captura Automática</h2>
+              <p>Cada lead se registra automáticamente con nombre, teléfono y estado. Los datos están seguros y organizados.</p>
             </Reveal>
 
-            <div className="sheet-container">
-              <iframe
-                src="https://docs.google.com/spreadsheets/d/1X4H635CpZhMyhTCN5agcweoEz6YTlRk66j00m_x2GQ8/edit?usp=sharing"
-                width="100%"
-                height="600"
-                frameBorder="0"
-                title="THREE3 - Demo Leads en Vivo"
-              />
+            <div className="cta-leads">
+              <article className="leads-benefit">
+                <div className="icon">📊</div>
+                <h3>Registro Automático</h3>
+                <p>Cada cliente que interactúa con tu bot queda guardado en nuestra base de datos</p>
+              </article>
+
+              <article className="leads-benefit">
+                <div className="icon">🔐</div>
+                <h3>Datos Seguros</h3>
+                <p>Encriptación de extremo a extremo. Cumplimos LGPD y regulaciones de privacidad</p>
+              </article>
+
+              <article className="leads-benefit">
+                <div className="icon">📈</div>
+                <h3>Reportes Personalizados</h3>
+                <p>Accede a tu Sheet privado con métricas de conversión, leads perdidos y oportunidades</p>
+              </article>
+            </div>
+
+            <div className="cta-leads-action">
+              <p>Cada cliente que adquiere THREE3 recibe su propio Google Sheet privado con acceso exclusivo.</p>
+              <AgendarBtn evento="leads-cta" />
             </div>
           </div>
         </section>
