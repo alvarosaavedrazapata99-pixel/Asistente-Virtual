@@ -1,16 +1,18 @@
-.page{background:#fff;color:#1a1a1a;min-height:100vh;font:400 16px/1.65 Georgia,"Times New Roman",serif;padding:32px max(16px,env(safe-area-inset-right,0px)) 56px max(16px,env(safe-area-inset-left,0px));--mute:#555;--line:#cfcfcf}
+.page{background:#f5f8ff;color:#0d1526;min-height:100vh;font:400 16px/1.7 var(--font-inter),Inter,system-ui,sans-serif;padding:0 0 72px;--mute:#4a5670;--line:#d6deee;--cy:#1e6bff}
 .page *{box-sizing:border-box}
-.page main{max-width:780px;margin:0 auto}
-.page a{color:#0b3d91}
-.top{font:500 14px system-ui,sans-serif;margin-bottom:28px}
-.page h1{font:700 26px/1.25 Georgia,serif;margin:0 0 6px;text-transform:uppercase;letter-spacing:.02em}
+.marca{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px max(20px,env(safe-area-inset-left,0px));background:#040814;color:#f5f8ff;border-bottom:2px solid #19e3ff}
+.logo{display:inline-flex;align-items:center;gap:10px;color:#f5f8ff;text-decoration:none;font:400 15px var(--font-michroma),Michroma,sans-serif;letter-spacing:.06em}
+.volver{color:#6ff3ff;text-decoration:none;font:500 14px var(--font-inter),Inter,sans-serif}
+.page main{max-width:780px;margin:0 auto;padding:40px 20px 0}
+.page a{color:var(--cy)}
+.page h1{font:400 30px/1.2 var(--font-michroma),Michroma,sans-serif;margin:0 0 6px;letter-spacing:.02em}
 .meta{color:var(--mute);font-size:14px;margin:0 0 24px;padding-bottom:18px;border-bottom:1px solid var(--line)}
-.page h2{font:700 18px/1.3 Georgia,serif;margin:30px 0 10px;text-transform:none;letter-spacing:0}
-.page h3{font:700 16px/1.4 Georgia,serif;margin:18px 0 6px}
+.page h2{font:700 20px/1.3 var(--font-inter),Inter,sans-serif;margin:40px 0 10px;padding-top:8px;border-top:1px solid var(--line);scroll-margin-top:80px}
+.page h3{font:600 16px/1.4 var(--font-inter),Inter,sans-serif;margin:18px 0 6px}
 .page p{margin:0 0 12px}
 .page ul,.page ol{margin:0 0 12px;padding-left:22px}
-.page li{margin:4px 0}
-.idx{border:1px solid var(--line);padding:14px 20px;margin:0 0 8px}
+.page li{margin:6px 0}
+.idx{background:#fff;border:1px solid var(--line);border-left:4px solid #19e3ff;border-radius:12px;padding:14px 20px;margin:0 0 8px}
 .idx ol{margin:0}
-.aviso{border:1px solid var(--line);padding:12px 16px;font-size:14.5px;color:var(--mute);margin:20px 0}
-.pie{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+.libro{display:inline-block;border:1px solid var(--cy);border-radius:10px;padding:10px 16px;font-weight:600;text-decoration:none}
+.pie{margin-top:48px;padding-top:16px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}

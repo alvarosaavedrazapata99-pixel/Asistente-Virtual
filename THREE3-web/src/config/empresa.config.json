@@ -1,9 +1,10 @@
 {
-  "_nota": "Datos reales de la empresa. Mientras un campo esté vacío, /legal muestra [COMPLETAR]. whatsapp: solo dígitos con código de país. whatsapp_activo: poner true SOLO cuando el número ya responda en WhatsApp; mientras sea false, el botón abre el formulario.",
+  "_nota": "Datos reales de la empresa. Mientras un campo esté vacío, /legal muestra [COMPLETAR]. whatsapp: solo dígitos con código de país. whatsapp_activo: poner true SOLO cuando el número ya responda en WhatsApp; mientras sea false, el botón abre el formulario. libro_reclamaciones: URL del Libro de Reclamaciones virtual; vacío = no se muestra el enlace. Los datos vacíos (razón social, RUC, domicilio) simplemente no se muestran en /legal.",
   "razon_social": "",
   "ruc": "",
   "domicilio": "",
   "correo": "three.3agencyweb@gmail.com",
   "whatsapp": "51934467321",
-  "whatsapp_activo": true
+  "whatsapp_activo": true,
+  "libro_reclamaciones": ""
 }

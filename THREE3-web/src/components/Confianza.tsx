@@ -44,7 +44,7 @@ const FAQ: { t: string; items: { q: string; a: string }[] }[] = [
     { q: "¿El bot funciona en WhatsApp de inmediato?", a: "No siempre. WhatsApp Business exige una verificación de Meta. Te acompañamos en ese trámite y te avisamos en qué estado está." },
     { q: "¿Funciona también en Instagram, Facebook o TikTok?", a: "Instagram y Facebook se conectan por Meta, igual que WhatsApp. TikTok tiene reglas propias y se evalúa caso por caso. Cuántos canales incluye cada plan está en la sección de planes." },
     { q: "¿Puedo ver cómo respondería antes de contratar?", a: "Sí: prueba la demo de esta página con el rubro más parecido al tuyo. Es un ejemplo, tu bot se arma con la información de tu negocio." },
-    { q: "¿Qué licencia recibo en un personaje 3D?", a: "Cada entrega incluye una licencia escrita con su alcance de uso. Si necesitas exclusividad, se cotiza aparte." },
+    { q: "¿De quién son los reels que me entregan?", a: "Para tu negocio. Dónde y cómo puedes usarlos (redes, publicidad, pantalla del local) queda por escrito en la propuesta, antes de grabar." },
   ] },
   { t: "Seguridad y legal", items: [
     { q: "¿Mis datos están seguros?", a: "Usamos tus datos solo para responder tu solicitud y los tratamos según la Ley N.º 29733. La conexión es cifrada y la información se guarda con copias de seguridad. El detalle está en la política de privacidad." },

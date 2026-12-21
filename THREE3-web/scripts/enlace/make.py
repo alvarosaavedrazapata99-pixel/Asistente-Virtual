@@ -52,3 +52,14 @@ for f in glob.glob(W+'/mas/*.html'):
     n=os.path.basename(f)[:-5]
     pg='<!doctype html><html lang="es-PE"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>THREE3 '+n+'</title>'+GF+'<style>'+css+'</style></head><body>'+fix(body(f)).replace('href="/diagnostico"','href="index.html#planes"')+'<script>'+MJ+'</script></body></html>'
     open(O+'/mas-'+n+'.html','w',encoding='utf8').write(pg)
+
+# /cafeterias: página estática propia (public/cafeterias.html) con sus imágenes, videos y estilos
+shutil.copytree(ROOT+'/public/cafeterias',O+'/cafeterias',ignore=shutil.ignore_patterns('rockafe.*'))
+ch=open(ROOT+'/public/cafeterias.html',encoding='utf8').read()
+ch=re.sub(r'(src|href|poster)="/cafeterias/',r'\1="cafeterias/',ch).replace('url(/cafeterias/','url(').replace('src="/assets/','src="assets/').replace('href="/legal"','href="legal.html"').replace('href="/"','href="index.html"')
+open(O+'/cafeterias.html','w',encoding='utf8').write(ch)
+cc=open(O+'/cafeterias/cafeteria.css',encoding='utf8').read().replace('url(/cafeterias/images/','url(images/')
+open(O+'/cafeterias/cafeteria.css','w',encoding='utf8').write(cc)
+for f in glob.glob(O+'/*.html'):
+    t=open(f,encoding='utf8').read().replace('href="/cafeterias"','href="cafeterias.html"')
+    open(f,'w',encoding='utf8').write(t)

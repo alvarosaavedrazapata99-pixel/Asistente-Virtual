@@ -1,0 +1,11 @@
+{
+  "_nota": "Precio de referencia del reel que se muestra en la web. precio_desde: número en soles (por ejemplo 150) o null para no mostrar precio. El texto final dice «Reel desde S/ X». caso: primer caso real; se muestra solo cuando hay permiso escrito del cliente (permiso_escrito: true) y un video en public/videos/.",
+  "precio_desde": null,
+  "caso": {
+    "permiso_escrito": false,
+    "negocio": "",
+    "rubro": "",
+    "video_base": "",
+    "poster": ""
+  }
+}

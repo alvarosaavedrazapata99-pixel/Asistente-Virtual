@@ -783,3 +783,19 @@ html:has(.deck){scroll-snap-type:y mandatory}
 .tc-packs li.hot span{color:var(--cy)}
 @media(max-width:900px){.tc-top{grid-template-columns:1fr;gap:24px}.tc-media{order:-1}.tc-packs,.tc-steps{grid-template-columns:1fr}}
 @media(max-width:480px){.tc-packs li{padding:16px}}
+
+/* Reels en el inicio (21-dic-2026) */
+.reel-precio{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin:0 0 22px;padding:14px 18px;border:1px solid var(--line);border-radius:16px;background:var(--panel)}
+.reel-precio small{font:500 12px var(--m);letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.reel-precio b{font:400 26px/1.1 var(--d);color:var(--fg)}
+.reel-precio span{flex-basis:100%;font-size:13px;color:var(--mute)}
+.reel-rubros{list-style:none;margin:28px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.reel-rubros li{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font:500 13px var(--b);color:var(--mute)}
+
+/* WhatsApp flotante en todas las páginas */
+.wa-flot{position:fixed;right:max(18px,env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:30;display:inline-flex;align-items:center;gap:8px;height:54px;padding:0 18px 0 14px;border-radius:999px;background:#25d366;color:#05210f;font:600 15px var(--b,system-ui),system-ui,sans-serif;text-decoration:none;box-shadow:0 10px 28px -8px rgba(0,0,0,.55);transition:transform .2s}
+.wa-flot:hover{transform:translateY(-2px)}
+.wa-flot:focus-visible{outline:2px solid #19e3ff;outline-offset:3px}
+.wa-flot svg{width:26px;height:26px;flex:none}
+@media(max-width:720px){.wa-flot{bottom:calc(84px + env(safe-area-inset-bottom,0px));padding:0;width:54px;justify-content:center}.wa-flot span{display:none}}
+@media(prefers-reduced-motion:reduce){.wa-flot{transition:none}}

@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Inter, Michroma } from "next/font/google";
 import "./globals.css";
+import { WhatsappFlotante } from "@/components/WhatsappFlotante";
 
 const michroma = Michroma({ weight: "400", subsets: ["latin"], variable: "--font-michroma", display: "swap" });
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
@@ -25,7 +26,10 @@ export const viewport: Viewport = { themeColor: "#040814" };
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="es-PE" className={`${michroma.variable} ${inter.variable}`}>
-      <body className="min-h-screen antialiased">{children}</body>
+      <body className="min-h-screen antialiased">
+        {children}
+        <WhatsappFlotante />
+      </body>
     </html>
   );
 }

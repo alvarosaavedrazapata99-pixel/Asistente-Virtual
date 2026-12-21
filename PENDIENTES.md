@@ -75,3 +75,16 @@ Pendiente:
 - Diagnóstico automático (en construcción, 6 nov): motor `public/diagnostico-core.js` (22 rubros, 11 preguntas, nivel de automatización, pérdida estimada, plan sugerido, interés muy/interesado/explorando), API `/api/diagnostico` (recalcula en servidor, Turnstile, guarda, correo al cliente y aviso a THREE3 vía Resend), `/api/admin/diagnosticos`, migraciones `0004_diagnosticos.sql` y `0005_uso_ia.sql`. Variables nuevas: `RESEND_API_KEY` (Secret), `EMAIL_REMITENTE`, `AVISO_EMAIL`. Falta: página `/diagnostico`, textos de la web y pestañas del panel.
 - Costos de IA: `public/costos-core.js` (precios por millón de tokens) y medición real por cliente en la tabla `uso_ia` (vista `uso_ia_mensual`, `/api/admin/uso`). El bot ahora usa `effort: low` y `max_tokens: 1024` (en Haiku 5.5 el pensamiento viene activo y se cobra como salida).
 - Videos de sección (6 nov): 5 animaciones propias (Cómo trabajamos, Después de tu bot, Planes, Personaje 3D, Instagram) generadas cuadro por cuadro con `node scripts/video/grabar.mjs [id]` desde `THREE3-web/scripts/video/escenas/*.html` (requiere `npm run build:cf` antes). Salen en MP4 y WebM, versión liviana `_sm` y póster. Para cambiar un video: editar su escena y volver a ejecutar el comando.
+
+## Mejoras de la revisión del 11-dic (rama `mejoras-web-dic`, 21-dic-2026)
+Hecho, sin publicar en producción:
+- Quitado "1000+ negocios" y los 3 testimonios del inicio (el componente queda sin usar).
+- Sección "Reels para tu negocio" justo después del inicio (`src/components/Reels.tsx`).
+- Precio del reel por config: `src/config/reels.config.json` → `precio_desde` (null = no se muestra).
+- Caso real del reel por config (`caso`), solo se muestra con `permiso_escrito: true` y su video.
+- Botón flotante de WhatsApp en todas las páginas (layout + /cafeterias).
+- /legal sin "borrador" ni [COMPLETAR] a la vista: los datos vacíos se omiten; enlace al Libro de Reclamaciones por `libro_reclamaciones` en `empresa.config.json`.
+- /cafeterias: sin ® ni ™, sin nombrar cafeterías reales, video principal de café (antes batería), paleta THREE3 (azul noche y cian).
+- Tabla de planes: Profesional con "1 canal" y "Nivel de interés"; FAQ del personaje 3D cambiada por una de reels.
+Falta (solo el dueño): precio del reel, permiso escrito del restaurante para usar su reel, RUC/razón social/domicilio, Libro de Reclamaciones virtual, revisión de abogado de /legal.
+Para publicar: fusionar `mejoras-web-dic` en `three3-web-carga` (Cloudflare despliega solo).

@@ -3,10 +3,10 @@ import { Reveal } from "./Reveal";
 export function PricingComparison() {
   const features = [
     { name: "Bot básico", inicial: true, prof: true, avanz: true },
-    { name: "1 canal", inicial: true, prof: false, avanz: true },
+    { name: "1 canal", inicial: true, prof: true, avanz: true },
     { name: "2+ canales", inicial: false, prof: true, avanz: true },
     { name: "CRM incluido", inicial: false, prof: false, avanz: true },
-    { name: "Lead scoring", inicial: false, prof: false, avanz: true },
+    { name: "Nivel de interés de cada cliente", inicial: false, prof: true, avanz: true },
     { name: "Seguimiento auto", inicial: false, prof: true, avanz: true },
     { name: "Excel maestro", inicial: false, prof: false, avanz: true },
     { name: "Integraciones", inicial: false, prof: false, avanz: true },
