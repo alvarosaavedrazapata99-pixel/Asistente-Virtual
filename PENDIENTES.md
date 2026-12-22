@@ -80,11 +80,11 @@ Pendiente:
 Hecho, sin publicar en producción:
 - Quitado "1000+ negocios" y los 3 testimonios del inicio (el componente queda sin usar).
 - Sección "Reels para tu negocio" justo después del inicio (`src/components/Reels.tsx`).
-- Precio del reel por config: `src/config/reels.config.json` → `precio_desde` (null = no se muestra).
+- Sin precios en la web (regla del dueño, 21-dic): se quitó el espacio "Reel desde S/".
 - Caso real del reel por config (`caso`), solo se muestra con `permiso_escrito: true` y su video.
 - Botón flotante de WhatsApp en todas las páginas (layout + /cafeterias).
 - /legal sin "borrador" ni [COMPLETAR] a la vista: los datos vacíos se omiten; enlace al Libro de Reclamaciones por `libro_reclamaciones` en `empresa.config.json`.
 - /cafeterias: sin ® ni ™, sin nombrar cafeterías reales, video principal de café (antes batería), paleta THREE3 (azul noche y cian).
 - Tabla de planes: Profesional con "1 canal" y "Nivel de interés"; FAQ del personaje 3D cambiada por una de reels.
-Falta (solo el dueño): precio del reel, permiso escrito del restaurante para usar su reel, RUC/razón social/domicilio, Libro de Reclamaciones virtual, revisión de abogado de /legal.
+Falta (solo el dueño): permiso escrito del restaurante para usar su reel, RUC/razón social/domicilio, Libro de Reclamaciones virtual, revisión de abogado de /legal.
 Para publicar: fusionar `mejoras-web-dic` en `three3-web-carga` (Cloudflare despliega solo).

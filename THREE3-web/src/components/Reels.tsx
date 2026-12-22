@@ -4,8 +4,6 @@ import { LoopVideo } from "./LoopVideo";
 import { Reveal } from "./Reveal";
 
 const wa = (texto: string) => `https://wa.me/${empresa.whatsapp}?text=${encodeURIComponent(texto)}`;
-const desde = reels.precio_desde as number | null;
-const precio: number | null = typeof desde === "number" && desde > 0 ? desde : null;
 const caso = reels.caso.permiso_escrito && reels.caso.video_base ? reels.caso : null;
 
 const RUBROS = ["Restaurantes", "Cafeterías", "Tiendas", "Salones y spas", "Gimnasios", "Hoteles"];
@@ -26,13 +24,6 @@ export function Reels() {
                 <li><b>Tu producto real</b>, grabado en tu local</li>
                 <li><b>Tu logo</b> al cierre de cada reel</li>
               </ul>
-              {precio !== null && (
-                <p className="reel-precio">
-                  <small>Reel desde</small>
-                  <b>S/ {precio.toLocaleString("en-US")}</b>
-                  <span>Precio final por escrito antes de producir.</span>
-                </p>
-              )}
               <div className="cta">
                 <a className="btn amb" href={wa("Hola THREE3, quiero un reel para mi negocio")} target="_blank" rel="noopener noreferrer" data-ev="reels:wa">Pedir mi reel por WhatsApp</a>
                 <a className="btn ghost" href="/cafeterias">Ver ejemplos para cafeterías</a>

@@ -1,6 +1,5 @@
 {
-  "_nota": "Precio de referencia del reel que se muestra en la web. precio_desde: número en soles (por ejemplo 150) o null para no mostrar precio. El texto final dice «Reel desde S/ X». caso: primer caso real; se muestra solo cuando hay permiso escrito del cliente (permiso_escrito: true) y un video en public/videos/.",
-  "precio_desde": null,
+  "_nota": "Sin precios en la web (regla del dueño, 21-dic-2026): los precios se dan por WhatsApp o en la propuesta. caso: primer caso real; se muestra solo cuando hay permiso escrito del cliente (permiso_escrito: true) y un video en public/videos/.",
   "caso": {
     "permiso_escrito": false,
     "negocio": "",
